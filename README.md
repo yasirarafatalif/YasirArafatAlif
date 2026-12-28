@@ -7,28 +7,17 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=YASIR+ARAFAT+ALIF;FULL-STACK+WEB+DEVELOPER" alt="Typing SVG" /></a>
  <!-- <h3 align="center">👨‍💻 Yasir Arafat Alif | Software Engineer | Full Stack Web Developer</h3> -->
-<h3 align="left">👨‍💻 About Me:</h3>
+### 👨‍💻 About Me
 
-<p> Hi, I'm Yasir Arafat Alif, a Software Engineer and Full Stack Web Developer from Bangladesh, currently pursuing my Diploma in Computer Science & Engineering at Dhaka Polytechnic Institute.
+Hey! I'm **Yasir Arafat Alif**, a **Software Engineer and Full Stack Web Developer** from Bangladesh, currently pursuing my Diploma in Computer Science & Technology at Dhaka Polytechnic Institute. I enjoy turning ideas into functional, user-focused applications — from crafting intuitive user interfaces to developing secure, scalable, and reliable backend systems. I'm driven by curiosity, problem-solving, and the excitement of building software that solves real-world problems.
 
-I'm passionate about building modern, scalable, and user-focused web applications. My journey in software development started with frontend development, where I developed an interest in creating interactive user interfaces. As I progressed, I became increasingly interested in backend engineering, database architecture, API development, and understanding how complete software systems work behind the scenes.
+On the **frontend**, I build modern, responsive, and interactive user experiences using **React, Next.js, TypeScript, and Tailwind CSS**. On the **backend**, I work with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, and MongoDB** to develop RESTful APIs, manage complex data relationships, and implement authentication, authorization, and role-based access control (RBAC).
 
-I enjoy working across the full software development lifecycle — from designing responsive frontend interfaces to building RESTful APIs, implementing authentication and authorization, designing database schemas, and integrating third-party services. </p>
+With a growing focus on **Backend Engineering**, I enjoy working with modular architecture, database design, API development, and application security. I also love exploring how different components of an application communicate and work together to create maintainable and efficient software solutions.
 
-**💻 What I Do:**
-- Develop modern web applications using React.js and Next.js.
-- Build RESTful APIs using Node.js, Express.js, and TypeScript.
-- Design and manage databases using PostgreSQL, Prisma ORM, and MongoDB.
-- Implement authentication, authorization, and Role-Based Access Control (RBAC).
-- Work with modular architecture, database relationships, and maintainable code structures.
+Currently, I'm expanding my knowledge beyond full-stack application development and exploring the engineering concepts behind scalable software systems. My learning interests include **System Design, Distributed Systems, Cloud Computing, DevOps, Docker, CI/CD, and AI Integration**. I'm particularly interested in understanding how modern applications are designed, deployed, scaled, and maintained in real-world production environments.
 
-**🚀 Currently Focusing On:**
-- Advanced Backend Development with Node.js and TypeScript.
-- PostgreSQL, Prisma ORM, and Database Architecture.
-- Scalable API Design and Backend System Architecture.
-- Data Structures & Algorithms (DSA).
-- Software Design Principles and System Design.
-
+I believe great software engineering is not just about writing code — it's about understanding problems, designing effective solutions, continuously learning, and building systems that make a meaningful impact.
 
 ## Tech Stack
 
