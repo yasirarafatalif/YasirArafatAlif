@@ -6,18 +6,36 @@
 <p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=YASIR+ARAFAT+ALIF;FULL-STACK+WEB+DEVELOPER" alt="Typing SVG" /></a>
- <!-- <h3 align="center">👨‍💻 Yasir Arafat Alif | Software Engineer | Full Stack Web Developer</h3> -->
 ### 👨‍💻 About Me
+<p align="left">
+  <font size="4">
+    Hey! I'm <strong>Yasir Arafat Alif</strong>, a <strong>Software Engineer and Full Stack Web Developer</strong> from Bangladesh, currently pursuing my Diploma in Computer Science & Technology at Dhaka Polytechnic Institute. I enjoy turning ideas into functional, user-focused applications — from crafting intuitive user interfaces to developing secure, scalable, and reliable backend systems. I'm driven by curiosity, problem-solving, and the excitement of building software that solves real-world problems.
+  </font>
+</p>
 
-Hey! I'm **Yasir Arafat Alif**, a **Software Engineer and Full Stack Web Developer** from Bangladesh, currently pursuing my Diploma in Computer Science & Technology at Dhaka Polytechnic Institute. I enjoy turning ideas into functional, user-focused applications — from crafting intuitive user interfaces to developing secure, scalable, and reliable backend systems. I'm driven by curiosity, problem-solving, and the excitement of building software that solves real-world problems.
+<p align="left">
+  <font size="4">
+    On the <strong>frontend</strong>, I build modern, responsive, and interactive user experiences using <strong>React, Next.js, TypeScript, and Tailwind CSS</strong>. On the <strong>backend</strong>, I work with <strong>Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, and MongoDB</strong> to develop RESTful APIs, manage complex data relationships, and implement authentication, authorization, and role-based access control (RBAC).
+  </font>
+</p>
 
-On the **frontend**, I build modern, responsive, and interactive user experiences using **React, Next.js, TypeScript, and Tailwind CSS**. On the **backend**, I work with **Node.js, Express.js, TypeScript, PostgreSQL, Prisma ORM, and MongoDB** to develop RESTful APIs, manage complex data relationships, and implement authentication, authorization, and role-based access control (RBAC).
+<p align="left">
+  <font size="4">
+    With a growing focus on <strong>Backend Engineering</strong>, I enjoy working with modular architecture, database design, API development, and application security. I also love exploring how different components of an application communicate and work together to create maintainable and efficient software solutions.
+  </font>
+</p>
 
-With a growing focus on **Backend Engineering**, I enjoy working with modular architecture, database design, API development, and application security. I also love exploring how different components of an application communicate and work together to create maintainable and efficient software solutions.
+<p align="left">
+  <font size="4">
+    Currently, I'm expanding my knowledge beyond full-stack application development and exploring the engineering concepts behind scalable software systems. My learning interests include <strong>System Design, Distributed Systems, Cloud Computing, DevOps, Docker, CI/CD, and AI Integration</strong>. I'm particularly interested in understanding how modern applications are designed, deployed, scaled, and maintained in real-world production environments.
+  </font>
+</p>
 
-Currently, I'm expanding my knowledge beyond full-stack application development and exploring the engineering concepts behind scalable software systems. My learning interests include **System Design, Distributed Systems, Cloud Computing, DevOps, Docker, CI/CD, and AI Integration**. I'm particularly interested in understanding how modern applications are designed, deployed, scaled, and maintained in real-world production environments.
-
-I believe great software engineering is not just about writing code — it's about understanding problems, designing effective solutions, continuously learning, and building systems that make a meaningful impact.
+<p align="left">
+  <font size="4">
+    I believe great software engineering is not just about writing code — it's about understanding problems, designing effective solutions, continuously learning, and building systems that make a meaningful impact.
+  </font>
+</p>
 
 ## Tech Stack
 
@@ -100,12 +118,9 @@ I believe great software engineering is not just about writing code — it's abo
 ## GitHub Analytics
 
 <p align="center">
-  <p align="center">
   <img src="https://github-stats-alpha.vercel.app/api?username=yasirarafatalif&cc=1a1b26&tc=70a5fd&ic=bf91f3&bc=00000000" height="165" alt="Arafat's GitHub stats" />
+  &nbsp;&nbsp;
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yasirarafatalif&theme=tokyonight&border_radius=10&background=1a1b26&hide_border=true" height="165" alt="Arafat's GitHub streak" />
-</p>
-  <!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirarafatalif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" /> -->
-  <!-- <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yasirarafatalif&theme=tokyonight&hide_border=true" alt="GitHub Streak" /> -->
 </p>
 
 ## Contribution Graph
