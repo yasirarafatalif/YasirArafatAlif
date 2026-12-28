@@ -5,11 +5,11 @@
 />
 <p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=YASIR+ARAFAT+ALIF;FULL-STACK+WEB+DEVELOPER" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=YASIR+ARAFAT+ALIF;SOFTWARE+ENGINEER;BACKEND-FOCUSED+FULL+STACK+DEVELOPER" alt="Typing SVG" /></a>
 ### 👨‍💻 About Me
 <p align="left">
   <font size="4">
-    Hey! I'm <strong>Yasir Arafat Alif</strong>, a <strong>Software Engineer and Full Stack Web Developer</strong> from Bangladesh, currently pursuing my Diploma in Computer Science & Technology at Dhaka Polytechnic Institute. I enjoy turning ideas into functional, user-focused applications — from crafting intuitive user interfaces to developing secure, scalable, and reliable backend systems. I'm driven by curiosity, problem-solving, and the excitement of building software that solves real-world problems.
+    Hey! I'm <strong>Yasir Arafat Alif</strong>, a <strong>Software Engineer and Full Stack Web Developer</strong> from Bangladesh, currently pursuing my <strong>Diploma </strong> in <strong>Computer Science & Technology</strong> at <strong>Dhaka Polytechnic Institute</strong>. I enjoy turning ideas into functional, user-focused applications — from crafting intuitive user interfaces to developing secure, scalable, and reliable backend systems. I'm driven by curiosity, problem-solving, and the excitement of building software that solves real-world problems.
   </font>
 </p>
 
