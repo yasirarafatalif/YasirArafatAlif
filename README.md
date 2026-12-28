@@ -6,18 +6,29 @@
 <p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=YASIR+ARAFAT+ALIF;FULL-STACK+WEB+DEVELOPER" alt="Typing SVG" /></a>
+ <!-- <h3 align="center">👨‍💻 Yasir Arafat Alif | Software Engineer | Full Stack Web Developer</h3> -->
+<h3 align="left">👨‍💻 About Me:</h3>
 
+<p> Hi, I'm Yasir Arafat Alif, a Software Engineer and Full Stack Web Developer from Bangladesh, currently pursuing my Diploma in Computer Science & Engineering at Dhaka Polytechnic Institute.
 
-<h3 align="center">👨‍💻 Yasir Arafat Alif | Full-Stack Web Developer 🎓 6th Semester CSE Student at Dhaka Polytechnic Institute Passionate about coding and building modern web</h3>
+I'm passionate about building modern, scalable, and user-focused web applications. My journey in software development started with frontend development, where I developed an interest in creating interactive user interfaces. As I progressed, I became increasingly interested in backend engineering, database architecture, API development, and understanding how complete software systems work behind the scenes.
 
-<h3 align="left"> About Me:</h3>
+I enjoy working across the full software development lifecycle — from designing responsive frontend interfaces to building RESTful APIs, implementing authentication and authorization, designing database schemas, and integrating third-party services. </p>
 
-- 🌱 I’m currently learning **PRISMA, NODE.JS AND POSTGRESQL**
-- 🎓 5th‑semester **CSE** student at **Dhaka Polytechnic**.
+**💻 What I Do:**
+- Develop modern web applications using React.js and Next.js.
+- Build RESTful APIs using Node.js, Express.js, and TypeScript.
+- Design and manage databases using PostgreSQL, Prisma ORM, and MongoDB.
+- Implement authentication, authorization, and Role-Based Access Control (RBAC).
+- Work with modular architecture, database relationships, and maintainable code structures.
 
-- 🌍 From **Uttara**, currently in **Dhaka** timezone region.
-- 💻 Interested in web development (**BACK-END & DSA**)
-- 📫 How to reach me **yasirarafatalif1@gmail.com**
+**🚀 Currently Focusing On:**
+- Advanced Backend Development with Node.js and TypeScript.
+- PostgreSQL, Prisma ORM, and Database Architecture.
+- Scalable API Design and Backend System Architecture.
+- Data Structures & Algorithms (DSA).
+- Software Design Principles and System Design.
+
 
 ## Tech Stack
 
